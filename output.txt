@@ -1,7 +1,0 @@
-TwoWayCommunication.cpp
-a.out
-dup2.cpp
-exec.cpp
-fork.cpp
-output.txt
-pipe.cpp
